@@ -1,0 +1,108 @@
+{
+	"users":[
+		{
+			"id":1,
+			"name":"Ana",
+			"surname":"Mustafenco",
+			"photo_url":"https://png.pngtree.com/png-vector/20220520/ourmid/pngtree-woman-icon-in-flat-style-consultant-woman-employee-vector-png-image_36604856.jpg",
+			"balance":1500
+		},
+		{
+			"id":2,
+			"name":"Andrei",
+			"surname":"Gritco",
+			"photo_url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOuxrvcNMfGLh73uKP1QqYpKoCB0JLXiBMvA&s",
+			"balance":2500
+		},
+		{
+			"id":3,
+			"name":"Alex",
+			"surname":"Popa",
+			"photo_url":"https://img.icons8.com/3d-fluency/1200/person-male.jpg",
+			"balance":1800
+		}
+	],
+	"products":[
+		{
+			"id":1,
+			"name":"Toothless",
+			"descroption":"Lego din colectia: How to Train Your Dragon",
+			"price":1200,
+			"autor_id":2,
+			"photo_url":"https://www.lego.com/cdn/cs/set/assets/blt27ee0bb344dc3271/10375_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1"
+		},
+		{
+			"id":2,
+			"name":"Death Star™",
+			"descroption":"Lego din colectia: Star Wars",
+			"price":20000,
+			"autor_id":1,
+			"photo_url":"https://www.lego.com/cdn/cs/set/assets/blt8c9b3ec1adec32b2/75419_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1"
+		},
+		{
+			"id":3,
+			"name":"RIVENDELL™",
+			"descroption":"Lego din colectia: THE LORD OF THE RINGS",
+			"price":9600,
+			"autor_id":2,
+			"photo_url":"https://www.lego.com/cdn/cs/set/assets/bltec012c948c003fba/10316_alt16.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1"
+		},
+		{
+			"id":4,
+			"name":"Santa's Post Office",
+			"descroption":"Lego din colectia: Winter",
+			"price":2000,
+			"autor_id":3,
+			"photo_url":"https://www.lego.com/cdn/cs/set/assets/blt3c4e5efcccc53a93/10339_Prod.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1"
+		},
+		{
+			"id":5,
+			"name":"Alpine Lodge",
+			"descroption":"Lego din colectia: Winter",
+			"price":2000,
+			"autor_id":1,
+			"photo_url":"https://www.lego.com/cdn/cs/set/assets/blt2069f4aa0d3bb63a/10325.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1"
+		},
+		{
+			"id":6,
+			"name":"Family Christmas Tree",
+			"descroption":"Lego din colectia: Winter",
+			"price":6000,
+			"autor_id":2,
+			"photo_url":"https://www.lego.com/cdn/cs/set/assets/bltae6e1e985a290a75/41843_WEB_PRI_NOBG_2.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1"
+		},
+		{
+			"id":7,
+			"name":"Festive Gingerbread House",
+			"descroption":"Lego din colectia: Winter",
+			"price":780,
+			"autor_id":3,
+			"photo_url":"https://www.lego.com/cdn/cs/set/assets/bltb7a1123d80cfb95b/40809_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1"
+		},
+		{
+			"id":8,
+			"name":"Gingerbread AT-AT™ Walker",
+			"descroption":"Lego din colectia: Star Wars",
+			"price":1300,
+			"autor_id":1,
+			"photo_url":"https://www.lego.com/cdn/cs/set/assets/blt6d4c85ec676b3157/40806_Prod.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1"
+		},
+		{
+			"id":9,
+			"name":"Arkham Asylum™",
+			"descroption":"Lego din colectia: DC",
+			"price":6000,
+			"autor_id":2,
+			"photo_url":"https://www.lego.com/cdn/cs/set/assets/blt52d7fce5233e7f7f/76300_Prod_en-gb.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1"
+		},
+		{
+			"id":10,
+			"name":"NINJAGO® City Markets",
+			"descroption":"Lego din colectia: NINJAGO®",
+			"price":7100,
+			"autor_id":3,
+			"photo_url":"https://www.lego.com/cdn/cs/set/assets/blt17452f7f0b4a4d08/71799.png?format=webply&fit=bounds&quality=75&width=800&height=800&dpr=1"
+		}
+
+	]
+}
